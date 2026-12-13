@@ -135,12 +135,13 @@ npm run preview
 - Boxes affected per error day: `15` boxes
 - Cost per wasted box: `₹80`
 
-Arithmetic:
+**Arithmetic (assuming 20 working days per month):**
 - Exposure per affected day: `15 × ₹80 = ₹1,200`
-- Expected affected days per 30-day month: `30 ÷ 20 = 1.5 days`
-- Potential monthly waste exposure: `1.5 × ₹1,200 = ₹1,800/month`
-- Potential annual waste exposure: `₹1,800 × 12 = ₹21,600/year`
+- Expected affected days per month: `20 ÷ 20 = 1 day`
+- Potential monthly waste exposure: `1 × ₹1,200 = ₹1,200/month`
+- Potential annual waste exposure: `₹1,200 × 12 = ₹14,400/year`
 
+These values represent estimated baseline exposure based on the client-reported problem, not verified savings or guaranteed financial benefits. 
 The **Business Impact** page clearly separates:
 1. **Baseline Business Problem** (static client-reported arithmetic above),
 2. **Simulated Application Results** (live figures from active orders),
